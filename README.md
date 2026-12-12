@@ -1,18 +1,13 @@
-# Emiliano Ferreyra
+### Hi there 👋 I'm Emiliano, a full stack developer from Buenos Aires, Argentina.
 
-Hi! I'm Emiliano, a full stack developer from Buenos Aires, Argentina. I write TypeScript every day, and I'm learning Go by building real things with it.
+TypeScript every day. Learning Go by building real things with it.
 
-## What I'm building
+*Updated December 2026*
 
-### Dubvault
-A music streaming backend in Go: library, collections, play history and HLS audio behind signed URLs. Tested, linted and checked in CI.
-- [dubvault](https://github.com/emilianooferreyra/dubvault): the Go backend
-- [dubvault-app](https://github.com/emilianooferreyra/dubvault-app): the Expo mobile app
+- 🎧  Building [dubvault](https://github.com/emilianooferreyra/dubvault): a music streaming backend in Go. Library, collections, play history and HLS audio behind signed URLs. Mobile client in [dubvault-app](https://github.com/emilianooferreyra/dubvault-app) (Expo).
 
-### Ampli
-A tool that helps DJs find the exact version of a track they hear in a live set. Go backend and Next.js web. Private for now.
+- 🔎  Building Ampli: a tool that helps DJs find the exact version of a track they hear in a live set. Go backend and Next.js web. Private for now.
 
-## Outside of code
-Handball, football and the gym.
+- 🤾  Outside of code: handball, football and the gym.
 
-Find me on [LinkedIn](https://www.linkedin.com/in/emilianooferreyra/).
+- 📫  How to reach me: emilianoferreyraa@gmail.com · [LinkedIn](https://www.linkedin.com/in/emilianooferreyra/)
