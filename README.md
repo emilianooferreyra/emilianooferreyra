@@ -1,47 +1,20 @@
-<h1>
- 👽<br>
-  👋 Hi there ― <br> 
-  my name is Emiliano <br> 
-</h1>
+# Hi, I'm Emiliano 👋
 
-<p>
+Full stack developer from Buenos Aires. I build music tech.
 
-🚀 About Me  
-Software Engineer passionate about building meaningful tech. I’m currently building **Ampli** — <br/> a free audio platform for creators to share podcasts, music, and audio content 🎧.
+## What I'm building
+- **[Dubvault](https://github.com/emilianooferreyra/dubvault)**: music streaming backend in Go. HLS streaming, keyset pagination, play tracking, tests in CI. Mobile app: [dubvault-app](https://github.com/emilianooferreyra/dubvault-app) (Expo).
+- **Ampli**: helps DJs find the exact version of any track they hear in a live set. Go + Next.js. Private for now.
+- **[scrapeer](https://github.com/emilianooferreyra/scrapeer)**: one table for any music link.
 
-🌱 Currently Learning  
-Node.js · Mobile Engineering · Fullstack Development
+## Stack
+TypeScript · React · Next.js · React Native · Node.js · NestJS · Go · PostgreSQL
 
-🎵 Outside of Code  
-You’ll find me curating techno & house playlists, playing handball, football with friends ⚽ or going for a run 🏃
+## Experience
+Ripio · MediaMonks · QuadMinds · GCBA
 
-</p>
+## Outside of code
+Techno and house playlists, handball, football and running.
 
-💻 Some technologies I like working with...
-
-```json
-{
-  "frontend": ["react", "nextjs", "css|mui|tailwindcss|bootstrap"],
-  "backend": [
-    "typescript",
-    "nodejs",
-    "express",
-    "firebase",
-    "mongodb",
-    "postgresql"
-  ],
-  "mobile": ["react Native", "expo"]
-}
-```
-
-#### Contact me on [Telegram](https://t.me/emilianoferreyra), we can chat at 🇪🇸 🇬🇧(I'm learning, I need more fluency).
-
- <h3>
-  📫  You can also check out my <b>latest works</b> or <b>contact me</b> on
-  <br>
-
-<a href="https://www.linkedin.com/in/emilianooferreyra/">Linkedin</a> or on my <a href="mailto:emilianoferreyraa@gmail.com">Gmail</a>
-
-</h3>
-
-### ― See ya! 👋
+## Contact
+[LinkedIn](https://www.linkedin.com/in/emilianooferreyra/) · [Portfolio](https://emilianoferreyra.vercel.app/)
