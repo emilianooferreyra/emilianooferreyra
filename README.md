@@ -10,4 +10,4 @@ TypeScript every day. Learning Go by building real things with it.
 
 - 🤾  Outside of code: handball, football and the gym.
 
-- 📫  How to reach me: emilianoferreyraa@gmail.com · [LinkedIn](https://www.linkedin.com/in/emilianooferreyra/)
+- 📫  How to reach me: [LinkedIn](https://www.linkedin.com/in/emilianooferreyra/)
