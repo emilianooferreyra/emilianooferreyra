@@ -1,20 +1,25 @@
-# Hi, I'm Emiliano 👋
+# Emiliano Ferreyra
 
-Full stack developer from Buenos Aires. I build music tech.
+Hi! I'm Emiliano, a full stack developer from Buenos Aires, Argentina. I write TypeScript every day, and I'm learning Go by building real things with it.
+
+> *Music first.*
+
+I listen to techno and house all the time, and I make playlists for fun. At some point I wanted to build the tools I use when I dig for music. That's what most of my side projects are about now.
 
 ## What I'm building
-- **[Dubvault](https://github.com/emilianooferreyra/dubvault)**: music streaming backend in Go. HLS streaming, keyset pagination, play tracking, tests in CI. Mobile app: [dubvault-app](https://github.com/emilianooferreyra/dubvault-app) (Expo).
-- **Ampli**: helps DJs find the exact version of any track they hear in a live set. Go + Next.js. Private for now.
-- **[scrapeer](https://github.com/emilianooferreyra/scrapeer)**: one table for any music link.
 
-## Stack
-TypeScript · React · Next.js · React Native · Node.js · NestJS · Go · PostgreSQL
+### Dubvault
+A music streaming backend in Go: library, collections, play history and HLS audio behind signed URLs. Tested, linted and checked in CI.
+- [dubvault](https://github.com/emilianooferreyra/dubvault): the Go backend
+- [dubvault-app](https://github.com/emilianooferreyra/dubvault-app): the Expo mobile app
 
-## Experience
-Ripio · MediaMonks · QuadMinds · GCBA
+### Ampli
+A tool that helps DJs find the exact version of a track they hear in a live set. Go backend and Next.js web. Private for now.
+
+### scrapeer
+[scrapeer](https://github.com/emilianooferreyra/scrapeer): one table for any music link. Paste an album, track or playlist and export CSV or JSONL.
 
 ## Outside of code
-Techno and house playlists, handball, football and running.
+Techno and house playlists, handball, football and the gym.
 
-## Contact
-[LinkedIn](https://www.linkedin.com/in/emilianooferreyra/) · [Portfolio](https://emilianoferreyra.vercel.app/)
+Find me on [LinkedIn](https://www.linkedin.com/in/emilianooferreyra/).
